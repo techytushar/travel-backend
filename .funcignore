@@ -1,0 +1,29 @@
+# Local settings and secrets (CRITICAL to ignore)
+local.settings.json
+*.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+
+# Testing and coverage
+.pytest_cache/
+htmlcov/
+.tox/
+coverage.xml
